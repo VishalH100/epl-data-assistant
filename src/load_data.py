@@ -9,7 +9,7 @@ print("Found", len(files), "files")
 # 2. Read each one and stack them into one table
 tables = []
 for f in files:
-    tables.append(pd.read_csv(f, encoding="latin-1"))
+    tables.append(pd.read_csv(f, encoding="utf-8"))
 df = pd.concat(tables, ignore_index=True)
 
 # 3. Save it into a database file
