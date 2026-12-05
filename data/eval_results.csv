@@ -1,0 +1,11 @@
+question,status,ai_sql
+How many matches are in the database?,PASS,SELECT COUNT(*) FROM matches;
+How many matches ended in a draw?,PASS,SELECT COUNT(*) FROM matches WHERE Result = 'D';
+What is the average number of goals per match in each season?,PASS,"SELECT Season, AVG(Home_Goals + Away_Goals) FROM matches GROUP BY Season"
+What was the highest scoring match?,PASS,SELECT * FROM matches WHERE (Home_Goals + Away_Goals) = (SELECT MAX(Home_Goals + Away_Goals) FROM matches)
+Which match had the biggest winning margin?,PASS,SELECT * FROM matches WHERE (ABS(Home_Goals - Away_Goals)) = (SELECT MAX(ABS(Home_Goals - Away_Goals)) FROM matches)
+How many home wins did Liverpool have in 2019-2020?,PASS,SELECT count(*) FROM matches WHERE Season = '2019-2020' AND Home_Team = 'Liverpool' AND Result = 'H'
+What was the average attendance in 2018-2019?,PASS,SELECT AVG(Attendance) FROM matches WHERE Season = '2018-2019' AND Attendance IS NOT NULL
+How many matches did Manchester United win in total in 2021-2022?,PASS,SELECT COUNT(*) FROM matches WHERE Season = '2021-2022' AND ((Home_Team = 'Manchester Utd' AND Result = 'H') OR (Away_Team = 'Manchester Utd' AND Result = 'A'))
+Which team scored the most goals in total in 2022-2023?,WRONG,"SELECT Team FROM (SELECT Home_Team AS Team, SUM(Home_Goals) AS TotalGoals FROM matches WHERE Season = '2022-2023' GROUP BY Home_Team UNION ALL SELECT Away_Team AS Team, SUM(Away_Goals) AS TotalGoals FROM matches WHERE Season = '2022-2023' GROUP BY Away_Team) GROUP BY Team HAVING SUM(TotalGoals) = (SELECT MAX(TotalGoals) FROM (SELECT Team, SUM(TotalGoals) AS TotalGoals FROM (SELECT Home_Team AS Team, SUM(Home_Goals) AS TotalGoals FROM matches WHERE Season = '2022-2023' GROUP BY Home_Team UNION ALL SELECT Away_Team AS Team, SUM(Away_Goals) AS TotalGoals FROM matches WHERE Season = '2022-2023' GROUP BY Away_Team) GROUP BY Team))"
+Which referee officiated the most matches?,WRONG,SELECT Referee FROM matches GROUP BY Referee HAVING COUNT(*) = (SELECT COUNT(*) FROM matches GROUP BY Referee ORDER BY COUNT(*) DESC LIMIT 1)
