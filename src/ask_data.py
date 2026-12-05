@@ -26,6 +26,7 @@ Rules:
 - Total goals in a match = Home_Goals + Away_Goals
 - To count a team's results, look at both Home_Team and Away_Team
 - Ignore NULL attendance when averaging
+- For "highest", "most" or "lowest" questions, never use LIMIT 1. Return every row tied for the top value (for example, compare with a subquery that finds the maximum).
 """
 
 
