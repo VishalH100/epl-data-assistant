@@ -1,0 +1,947 @@
+[
+ {
+  "id": "2018-2019-Manchester City",
+  "text": "Manchester City in the 2018-2019 Premier League season. Manchester City finished in position 1 with 98 points from 38 matches (32 wins, 2 draws, 4 losses). They scored 95 goals and conceded 23, a goal difference of +72. At home they won 18, drew 0 and lost 1; away from home they won 14, drew 2 and lost 3. Their biggest win was 6-0 against Chelsea (home), and their heaviest defeat was 0-2 against Chelsea (away). They kept 20 clean sheets and failed to score in 2 matches. Their expected goals (xG) were 84.3 for and 25.0 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Manchester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Liverpool",
+  "text": "Liverpool in the 2018-2019 Premier League season. Liverpool finished in position 2 with 97 points from 38 matches (30 wins, 7 draws, 1 losses). They scored 89 goals and conceded 22, a goal difference of +67. At home they won 17, drew 2 and lost 0; away from home they won 13, drew 5 and lost 1. Their biggest win was 5-0 against Huddersfield (home), and their heaviest defeat was 1-2 against Manchester City (away). They kept 21 clean sheets and failed to score in 3 matches. Their expected goals (xG) were 73.7 for and 28.5 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Liverpool",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Chelsea",
+  "text": "Chelsea in the 2018-2019 Premier League season. Chelsea finished in position 3 with 72 points from 38 matches (21 wins, 9 draws, 8 losses). They scored 63 goals and conceded 39, a goal difference of +24. At home they won 12, drew 6 and lost 1; away from home they won 9, drew 3 and lost 7. Their biggest win was 5-0 against Huddersfield (home), and their heaviest defeat was 0-6 against Manchester City (away). They kept 16 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 58.4 for and 36.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Chelsea",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Tottenham",
+  "text": "Tottenham in the 2018-2019 Premier League season. Tottenham finished in position 4 with 71 points from 38 matches (23 wins, 2 draws, 13 losses). They scored 67 goals and conceded 39, a goal difference of +28. At home they won 12, drew 2 and lost 5; away from home they won 11, drew 0 and lost 8. Their biggest win was 5-0 against Bournemouth (home), and their heaviest defeat was 1-3 against Wolves (home). They kept 13 clean sheets and failed to score in 6 matches. Their expected goals (xG) were 54.6 for and 47.0 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Tottenham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Arsenal",
+  "text": "Arsenal in the 2018-2019 Premier League season. Arsenal finished in position 5 with 70 points from 38 matches (21 wins, 7 draws, 10 losses). They scored 73 goals and conceded 51, a goal difference of +22. At home they won 14, drew 3 and lost 2; away from home they won 7, drew 4 and lost 8. Their biggest win was 5-1 against Bournemouth (home), and their heaviest defeat was 1-5 against Liverpool (away). They kept 8 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 60.1 for and 54.2 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Arsenal",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Manchester Utd",
+  "text": "Manchester Utd in the 2018-2019 Premier League season. Manchester Utd finished in position 6 with 66 points from 38 matches (19 wins, 9 draws, 10 losses). They scored 65 goals and conceded 54, a goal difference of +11. At home they won 10, drew 6 and lost 3; away from home they won 9, drew 3 and lost 7. Their biggest win was 5-1 against Cardiff City (away), and their heaviest defeat was 0-4 against Everton (away). They kept 7 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 61.5 for and 50.8 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Manchester Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Wolves",
+  "text": "Wolves in the 2018-2019 Premier League season. Wolves finished in position 7 with 57 points from 38 matches (16 wins, 9 draws, 13 losses). They scored 47 goals and conceded 46, a goal difference of +1. At home they won 10, drew 4 and lost 5; away from home they won 6, drew 5 and lost 8. Their biggest win was 3-0 against West Ham (home), and their heaviest defeat was 0-3 against Manchester City (away). They kept 9 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 51.9 for and 42.1 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Wolves",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Everton",
+  "text": "Everton in the 2018-2019 Premier League season. Everton finished in position 8 with 54 points from 38 matches (15 wins, 9 draws, 14 losses). They scored 54 goals and conceded 46, a goal difference of +8. At home they won 10, drew 4 and lost 5; away from home they won 5, drew 5 and lost 9. Their biggest win was 4-0 against Manchester Utd (home), and their heaviest defeat was 2-6 against Tottenham (home). They kept 14 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 49.7 for and 45.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Everton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Leicester City",
+  "text": "Leicester City in the 2018-2019 Premier League season. Leicester City finished in position 9 with 52 points from 38 matches (15 wins, 7 draws, 16 losses). They scored 51 goals and conceded 48, a goal difference of +3. At home they won 8, drew 3 and lost 8; away from home they won 7, drew 4 and lost 8. Their biggest win was 3-0 against Arsenal (home), and their heaviest defeat was 1-4 against Crystal Palace (home). They kept 10 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 52.4 for and 43.8 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Leicester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-West Ham",
+  "text": "West Ham in the 2018-2019 Premier League season. West Ham finished in position 10 with 52 points from 38 matches (15 wins, 7 draws, 16 losses). They scored 52 goals and conceded 55, a goal difference of -3. At home they won 9, drew 4 and lost 6; away from home they won 6, drew 3 and lost 10. Their biggest win was 3-0 against Southampton (home), and their heaviest defeat was 0-4 against Manchester City (home). They kept 7 clean sheets and failed to score in 14 matches. Their expected goals (xG) were 47.9 for and 61.9 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "West Ham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Watford",
+  "text": "Watford in the 2018-2019 Premier League season. Watford finished in position 11 with 50 points from 38 matches (14 wins, 8 draws, 16 losses). They scored 52 goals and conceded 59, a goal difference of -7. At home they won 8, drew 3 and lost 8; away from home they won 6, drew 5 and lost 8. Their biggest win was 5-1 against Cardiff City (away), and their heaviest defeat was 0-5 against Liverpool (away). They kept 7 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 48.3 for and 59.1 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Watford",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Crystal Palace",
+  "text": "Crystal Palace in the 2018-2019 Premier League season. Crystal Palace finished in position 12 with 49 points from 38 matches (14 wins, 7 draws, 17 losses). They scored 51 goals and conceded 53, a goal difference of -2. At home they won 5, drew 5 and lost 9; away from home they won 9, drew 2 and lost 8. Their biggest win was 4-1 against Leicester City (away), and their heaviest defeat was 1-3 against Manchester City (home). They kept 12 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 47.7 for and 50.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Crystal Palace",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Newcastle Utd",
+  "text": "Newcastle Utd in the 2018-2019 Premier League season. Newcastle Utd finished in position 13 with 45 points from 38 matches (12 wins, 9 draws, 17 losses). They scored 42 goals and conceded 48, a goal difference of -6. At home they won 8, drew 1 and lost 10; away from home they won 4, drew 8 and lost 7. Their biggest win was 4-0 against Fulham (away), and their heaviest defeat was 0-4 against Liverpool (away). They kept 11 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 39.0 for and 53.5 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Newcastle Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Bournemouth",
+  "text": "Bournemouth in the 2018-2019 Premier League season. Bournemouth finished in position 14 with 45 points from 38 matches (13 wins, 6 draws, 19 losses). They scored 56 goals and conceded 70, a goal difference of -14. At home they won 8, drew 5 and lost 6; away from home they won 5, drew 1 and lost 13. Their biggest win was 5-0 against Brighton (away), and their heaviest defeat was 0-5 against Tottenham (away). They kept 10 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 53.2 for and 56.8 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Bournemouth",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Burnley",
+  "text": "Burnley in the 2018-2019 Premier League season. Burnley finished in position 15 with 40 points from 38 matches (11 wins, 7 draws, 20 losses). They scored 45 goals and conceded 68, a goal difference of -23. At home they won 7, drew 2 and lost 10; away from home they won 4, drew 5 and lost 10. Their biggest win was 4-0 against Bournemouth (home), and their heaviest defeat was 0-5 against Manchester City (away). They kept 8 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 44.6 for and 62.0 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Burnley",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Southampton",
+  "text": "Southampton in the 2018-2019 Premier League season. Southampton finished in position 16 with 39 points from 38 matches (9 wins, 12 draws, 17 losses). They scored 45 goals and conceded 65, a goal difference of -20. At home they won 5, drew 8 and lost 6; away from home they won 4, drew 4 and lost 11. Their biggest win was 3-1 against Wolves (home), and their heaviest defeat was 1-6 against Manchester City (away). They kept 7 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 46.7 for and 55.3 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Southampton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Brighton",
+  "text": "Brighton in the 2018-2019 Premier League season. Brighton finished in position 17 with 36 points from 38 matches (9 wins, 9 draws, 20 losses). They scored 35 goals and conceded 60, a goal difference of -25. At home they won 6, drew 5 and lost 8; away from home they won 3, drew 4 and lost 12. Their biggest win was 3-1 against Crystal Palace (home), and their heaviest defeat was 0-5 against Bournemouth (home). They kept 7 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 35.2 for and 59.1 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Brighton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Cardiff City",
+  "text": "Cardiff City in the 2018-2019 Premier League season. Cardiff City finished in position 18 with 34 points from 38 matches (10 wins, 4 draws, 24 losses). They scored 34 goals and conceded 69, a goal difference of -35. At home they won 6, drew 2 and lost 11; away from home they won 4, drew 2 and lost 13. Their biggest win was 2-0 against West Ham (home), and their heaviest defeat was 0-5 against Manchester City (home). They kept 10 clean sheets and failed to score in 17 matches. Their expected goals (xG) were 42.1 for and 61.4 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Cardiff City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Fulham",
+  "text": "Fulham in the 2018-2019 Premier League season. Fulham finished in position 19 with 26 points from 38 matches (7 wins, 5 draws, 26 losses). They scored 34 goals and conceded 81, a goal difference of -47. At home they won 6, drew 3 and lost 10; away from home they won 1, drew 2 and lost 16. Their biggest win was 2-0 against Everton (home), and their heaviest defeat was 0-4 against Newcastle Utd (home). They kept 5 clean sheets and failed to score in 15 matches. Their expected goals (xG) were 41.3 for and 67.9 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Fulham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-Huddersfield",
+  "text": "Huddersfield in the 2018-2019 Premier League season. Huddersfield finished in position 20 with 16 points from 38 matches (3 wins, 7 draws, 28 losses). They scored 22 goals and conceded 76, a goal difference of -54. At home they won 2, drew 3 and lost 14; away from home they won 1, drew 4 and lost 14. Their biggest win was 2-0 against Wolves (away), and their heaviest defeat was 0-5 against Liverpool (away). They kept 5 clean sheets and failed to score in 19 matches. Their expected goals (xG) were 28.7 for and 61.0 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "Huddersfield",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Liverpool",
+  "text": "Liverpool in the 2019-2020 Premier League season. Liverpool finished in position 1 with 99 points from 38 matches (32 wins, 3 draws, 3 losses). They scored 85 goals and conceded 33, a goal difference of +52. At home they won 18, drew 1 and lost 0; away from home they won 14, drew 2 and lost 3. Their biggest win was 4-0 against Crystal Palace (home), and their heaviest defeat was 0-4 against Manchester City (away). They kept 15 clean sheets and failed to score in 3 matches. Their expected goals (xG) were 68.8 for and 37.6 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Liverpool",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Manchester City",
+  "text": "Manchester City in the 2019-2020 Premier League season. Manchester City finished in position 2 with 81 points from 38 matches (26 wins, 3 draws, 9 losses). They scored 102 goals and conceded 35, a goal difference of +67. At home they won 15, drew 2 and lost 2; away from home they won 11, drew 1 and lost 7. Their biggest win was 8-0 against Watford (home), and their heaviest defeat was 0-2 against Wolves (home). They kept 17 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 92.0 for and 36.5 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Manchester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Manchester Utd",
+  "text": "Manchester Utd in the 2019-2020 Premier League season. Manchester Utd finished in position 3 with 66 points from 38 matches (18 wins, 12 draws, 8 losses). They scored 66 goals and conceded 36, a goal difference of +30. At home they won 10, drew 7 and lost 2; away from home they won 8, drew 5 and lost 6. Their biggest win was 4-0 against Norwich City (home), and their heaviest defeat was 0-2 against Burnley (home). They kept 13 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 62.2 for and 37.8 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Manchester Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Chelsea",
+  "text": "Chelsea in the 2019-2020 Premier League season. Chelsea finished in position 4 with 66 points from 38 matches (20 wins, 6 draws, 12 losses). They scored 69 goals and conceded 54, a goal difference of +15. At home they won 11, drew 3 and lost 5; away from home they won 9, drew 3 and lost 7. Their biggest win was 4-0 against Everton (home), and their heaviest defeat was 0-4 against Manchester Utd (away). They kept 9 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 69.2 for and 38.7 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Chelsea",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Leicester City",
+  "text": "Leicester City in the 2019-2020 Premier League season. Leicester City finished in position 5 with 62 points from 38 matches (18 wins, 8 draws, 12 losses). They scored 67 goals and conceded 41, a goal difference of +26. At home they won 11, drew 4 and lost 4; away from home they won 7, drew 4 and lost 8. Their biggest win was 9-0 against Southampton (away), and their heaviest defeat was 0-4 against Liverpool (home). They kept 13 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 62.0 for and 45.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Leicester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Tottenham",
+  "text": "Tottenham in the 2019-2020 Premier League season. Tottenham finished in position 6 with 59 points from 38 matches (16 wins, 11 draws, 11 losses). They scored 61 goals and conceded 47, a goal difference of +14. At home they won 12, drew 3 and lost 4; away from home they won 4, drew 8 and lost 7. Their biggest win was 5-0 against Burnley (home), and their heaviest defeat was 0-3 against Brighton (away). They kept 8 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 47.8 for and 54.0 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Tottenham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Wolves",
+  "text": "Wolves in the 2019-2020 Premier League season. Wolves finished in position 7 with 59 points from 38 matches (15 wins, 14 draws, 9 losses). They scored 51 goals and conceded 40, a goal difference of +11. At home they won 8, drew 7 and lost 4; away from home they won 7, drew 7 and lost 5. Their biggest win was 3-0 against Everton (home), and their heaviest defeat was 2-5 against Chelsea (home). They kept 13 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 54.2 for and 38.1 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Wolves",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Arsenal",
+  "text": "Arsenal in the 2019-2020 Premier League season. Arsenal finished in position 8 with 56 points from 38 matches (14 wins, 14 draws, 10 losses). They scored 56 goals and conceded 48, a goal difference of +8. At home they won 10, drew 6 and lost 3; away from home they won 4, drew 8 and lost 7. Their biggest win was 4-0 against Norwich City (home), and their heaviest defeat was 0-3 against Manchester City (home). They kept 10 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 47.0 for and 55.6 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Arsenal",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Sheffield Utd",
+  "text": "Sheffield Utd in the 2019-2020 Premier League season. Sheffield Utd finished in position 9 with 54 points from 38 matches (14 wins, 12 draws, 12 losses). They scored 39 goals and conceded 39, a goal difference of +0. At home they won 10, drew 3 and lost 6; away from home they won 4, drew 9 and lost 6. Their biggest win was 3-0 against Chelsea (home), and their heaviest defeat was 0-3 against Manchester Utd (away). They kept 13 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 43.0 for and 51.3 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Sheffield Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Burnley",
+  "text": "Burnley in the 2019-2020 Premier League season. Burnley finished in position 10 with 54 points from 38 matches (15 wins, 9 draws, 14 losses). They scored 43 goals and conceded 50, a goal difference of -7. At home they won 8, drew 4 and lost 7; away from home they won 7, drew 5 and lost 7. Their biggest win was 3-0 against Bournemouth (home), and their heaviest defeat was 0-5 against Manchester City (away). They kept 15 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 47.5 for and 50.0 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Burnley",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Southampton",
+  "text": "Southampton in the 2019-2020 Premier League season. Southampton finished in position 11 with 52 points from 38 matches (15 wins, 7 draws, 16 losses). They scored 51 goals and conceded 60, a goal difference of -9. At home they won 6, drew 3 and lost 10; away from home they won 9, drew 4 and lost 6. Their biggest win was 3-0 against Norwich City (away), and their heaviest defeat was 0-9 against Leicester City (home). They kept 9 clean sheets and failed to score in 6 matches. Their expected goals (xG) were 56.2 for and 53.1 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Southampton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Everton",
+  "text": "Everton in the 2019-2020 Premier League season. Everton finished in position 12 with 49 points from 38 matches (13 wins, 10 draws, 15 losses). They scored 44 goals and conceded 56, a goal difference of -12. At home they won 8, drew 7 and lost 4; away from home they won 5, drew 3 and lost 11. Their biggest win was 3-1 against Crystal Palace (home), and their heaviest defeat was 0-4 against Chelsea (away). They kept 9 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 50.8 for and 48.3 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Everton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Newcastle Utd",
+  "text": "Newcastle Utd in the 2019-2020 Premier League season. Newcastle Utd finished in position 13 with 44 points from 38 matches (11 wins, 11 draws, 16 losses). They scored 38 goals and conceded 58, a goal difference of -20. At home they won 6, drew 8 and lost 5; away from home they won 5, drew 3 and lost 11. Their biggest win was 3-0 against Sheffield Utd (home), and their heaviest defeat was 0-5 against Manchester City (away). They kept 11 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 35.5 for and 65.6 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Newcastle Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Crystal Palace",
+  "text": "Crystal Palace in the 2019-2020 Premier League season. Crystal Palace finished in position 14 with 43 points from 38 matches (11 wins, 10 draws, 17 losses). They scored 31 goals and conceded 50, a goal difference of -19. At home they won 6, drew 5 and lost 8; away from home they won 5, drew 5 and lost 9. Their biggest win was 2-0 against Norwich City (home), and their heaviest defeat was 0-4 against Liverpool (away). They kept 10 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 36.0 for and 56.9 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Crystal Palace",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Brighton",
+  "text": "Brighton in the 2019-2020 Premier League season. Brighton finished in position 15 with 41 points from 38 matches (9 wins, 14 draws, 15 losses). They scored 39 goals and conceded 54, a goal difference of -15. At home they won 5, drew 7 and lost 7; away from home they won 4, drew 7 and lost 8. Their biggest win was 3-0 against Tottenham (home), and their heaviest defeat was 0-5 against Manchester City (home). They kept 9 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 45.8 for and 54.9 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Brighton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-West Ham",
+  "text": "West Ham in the 2019-2020 Premier League season. West Ham finished in position 16 with 39 points from 38 matches (10 wins, 9 draws, 19 losses). They scored 49 goals and conceded 62, a goal difference of -13. At home they won 6, drew 4 and lost 9; away from home they won 4, drew 5 and lost 10. Their biggest win was 4-0 against Bournemouth (home), and their heaviest defeat was 0-5 against Manchester City (home). They kept 7 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 48.9 for and 63.7 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "West Ham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Aston Villa",
+  "text": "Aston Villa in the 2019-2020 Premier League season. Aston Villa finished in position 17 with 35 points from 38 matches (9 wins, 8 draws, 21 losses). They scored 41 goals and conceded 67, a goal difference of -26. At home they won 7, drew 3 and lost 9; away from home they won 2, drew 5 and lost 12. Their biggest win was 5-1 against Norwich City (away), and their heaviest defeat was 1-6 against Manchester City (home). They kept 7 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 44.2 for and 67.7 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Aston Villa",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Bournemouth",
+  "text": "Bournemouth in the 2019-2020 Premier League season. Bournemouth finished in position 18 with 34 points from 38 matches (9 wins, 7 draws, 22 losses). They scored 40 goals and conceded 65, a goal difference of -25. At home they won 5, drew 6 and lost 8; away from home they won 4, drew 1 and lost 14. Their biggest win was 4-1 against Leicester City (home), and their heaviest defeat was 0-4 against West Ham (away). They kept 5 clean sheets and failed to score in 15 matches. Their expected goals (xG) were 44.8 for and 62.3 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Bournemouth",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Watford",
+  "text": "Watford in the 2019-2020 Premier League season. Watford finished in position 19 with 34 points from 38 matches (8 wins, 10 draws, 20 losses). They scored 36 goals and conceded 64, a goal difference of -28. At home they won 6, drew 6 and lost 7; away from home they won 2, drew 4 and lost 13. Their biggest win was 3-0 against Liverpool (home), and their heaviest defeat was 0-8 against Manchester City (away). They kept 9 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 49.0 for and 58.1 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Watford",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2019-2020-Norwich City",
+  "text": "Norwich City in the 2019-2020 Premier League season. Norwich City finished in position 20 with 21 points from 38 matches (5 wins, 6 draws, 27 losses). They scored 26 goals and conceded 75, a goal difference of -49. At home they won 4, drew 3 and lost 12; away from home they won 1, drew 3 and lost 15. Their biggest win was 3-1 against Newcastle Utd (home), and their heaviest defeat was 0-5 against Manchester City (away). They kept 5 clean sheets and failed to score in 20 matches. Their expected goals (xG) were 37.1 for and 66.5 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "Norwich City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Manchester City",
+  "text": "Manchester City in the 2020-2021 Premier League season. Manchester City finished in position 1 with 86 points from 38 matches (27 wins, 5 draws, 6 losses). They scored 83 goals and conceded 32, a goal difference of +51. At home they won 13, drew 2 and lost 4; away from home they won 14, drew 3 and lost 2. Their biggest win was 5-0 against Everton (home), and their heaviest defeat was 2-5 against Leicester City (home). They kept 19 clean sheets and failed to score in 3 matches. Their expected goals (xG) were 68.3 for and 30.1 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Manchester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Manchester Utd",
+  "text": "Manchester Utd in the 2020-2021 Premier League season. Manchester Utd finished in position 2 with 74 points from 38 matches (21 wins, 11 draws, 6 losses). They scored 73 goals and conceded 44, a goal difference of +29. At home they won 9, drew 4 and lost 6; away from home they won 12, drew 7 and lost 0. Their biggest win was 9-0 against Southampton (home), and their heaviest defeat was 1-6 against Tottenham (home). They kept 13 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 59.9 for and 41.9 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Manchester Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Liverpool",
+  "text": "Liverpool in the 2020-2021 Premier League season. Liverpool finished in position 3 with 69 points from 38 matches (20 wins, 9 draws, 9 losses). They scored 68 goals and conceded 42, a goal difference of +26. At home they won 10, drew 3 and lost 6; away from home they won 10, drew 6 and lost 3. Their biggest win was 7-0 against Crystal Palace (away), and their heaviest defeat was 2-7 against Aston Villa (away). They kept 12 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 67.7 for and 43.2 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Liverpool",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Chelsea",
+  "text": "Chelsea in the 2020-2021 Premier League season. Chelsea finished in position 4 with 67 points from 38 matches (19 wins, 10 draws, 9 losses). They scored 58 goals and conceded 36, a goal difference of +22. At home they won 9, drew 6 and lost 4; away from home they won 10, drew 4 and lost 5. Their biggest win was 4-0 against Crystal Palace (home), and their heaviest defeat was 2-5 against West Brom (home). They kept 18 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 62.4 for and 30.3 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Chelsea",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Leicester City",
+  "text": "Leicester City in the 2020-2021 Premier League season. Leicester City finished in position 5 with 66 points from 38 matches (20 wins, 6 draws, 12 losses). They scored 68 goals and conceded 50, a goal difference of +18. At home they won 9, drew 1 and lost 9; away from home they won 11, drew 5 and lost 3. Their biggest win was 5-0 against Sheffield Utd (home), and their heaviest defeat was 0-3 against West Ham (home). They kept 11 clean sheets and failed to score in 6 matches. Their expected goals (xG) were 56.1 for and 45.7 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Leicester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-West Ham",
+  "text": "West Ham in the 2020-2021 Premier League season. West Ham finished in position 6 with 65 points from 38 matches (19 wins, 8 draws, 11 losses). They scored 62 goals and conceded 47, a goal difference of +15. At home they won 10, drew 4 and lost 5; away from home they won 9, drew 4 and lost 6. Their biggest win was 4-0 against Wolves (home), and their heaviest defeat was 0-3 against Chelsea (away). They kept 11 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 55.3 for and 48.9 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "West Ham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Tottenham",
+  "text": "Tottenham in the 2020-2021 Premier League season. Tottenham finished in position 7 with 62 points from 38 matches (18 wins, 8 draws, 12 losses). They scored 68 goals and conceded 45, a goal difference of +23. At home they won 10, drew 3 and lost 6; away from home they won 8, drew 5 and lost 6. Their biggest win was 6-1 against Manchester Utd (away), and their heaviest defeat was 0-3 against Manchester City (away). They kept 12 clean sheets and failed to score in 6 matches. Their expected goals (xG) were 53.3 for and 49.1 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Tottenham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Arsenal",
+  "text": "Arsenal in the 2020-2021 Premier League season. Arsenal finished in position 8 with 61 points from 38 matches (18 wins, 7 draws, 13 losses). They scored 55 goals and conceded 39, a goal difference of +16. At home they won 8, drew 4 and lost 7; away from home they won 10, drew 3 and lost 6. Their biggest win was 4-0 against West Brom (away), and their heaviest defeat was 0-3 against Liverpool (home). They kept 12 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 51.8 for and 43.0 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Arsenal",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Leeds United",
+  "text": "Leeds United in the 2020-2021 Premier League season. Leeds United finished in position 9 with 59 points from 38 matches (18 wins, 5 draws, 15 losses). They scored 62 goals and conceded 54, a goal difference of +8. At home they won 8, drew 5 and lost 6; away from home they won 10, drew 0 and lost 9. Their biggest win was 5-0 against West Brom (away), and their heaviest defeat was 2-6 against Manchester Utd (away). They kept 12 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 55.6 for and 58.2 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Leeds United",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Everton",
+  "text": "Everton in the 2020-2021 Premier League season. Everton finished in position 10 with 59 points from 38 matches (17 wins, 8 draws, 13 losses). They scored 47 goals and conceded 48, a goal difference of -1. At home they won 6, drew 4 and lost 9; away from home they won 11, drew 4 and lost 4. Their biggest win was 5-2 against West Brom (home), and their heaviest defeat was 0-5 against Manchester City (away). They kept 12 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 45.6 for and 50.0 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Everton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Aston Villa",
+  "text": "Aston Villa in the 2020-2021 Premier League season. Aston Villa finished in position 11 with 55 points from 38 matches (16 wins, 7 draws, 15 losses). They scored 55 goals and conceded 46, a goal difference of +9. At home they won 7, drew 4 and lost 8; away from home they won 9, drew 3 and lost 7. Their biggest win was 7-2 against Liverpool (home), and their heaviest defeat was 0-3 against Leeds United (home). They kept 15 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 52.7 for and 51.3 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Aston Villa",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Newcastle Utd",
+  "text": "Newcastle Utd in the 2020-2021 Premier League season. Newcastle Utd finished in position 12 with 45 points from 38 matches (12 wins, 9 draws, 17 losses). They scored 46 goals and conceded 62, a goal difference of -16. At home they won 6, drew 5 and lost 8; away from home they won 6, drew 4 and lost 9. Their biggest win was 3-1 against Burnley (home), and their heaviest defeat was 1-4 against Manchester Utd (home). They kept 7 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 43.6 for and 58.4 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Newcastle Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Wolves",
+  "text": "Wolves in the 2020-2021 Premier League season. Wolves finished in position 13 with 45 points from 38 matches (12 wins, 9 draws, 17 losses). They scored 36 goals and conceded 52, a goal difference of -16. At home they won 7, drew 4 and lost 8; away from home they won 5, drew 5 and lost 9. Their biggest win was 2-0 against Crystal Palace (home), and their heaviest defeat was 0-4 against Burnley (home). They kept 10 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 36.5 for and 49.8 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Wolves",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Crystal Palace",
+  "text": "Crystal Palace in the 2020-2021 Premier League season. Crystal Palace finished in position 14 with 44 points from 38 matches (12 wins, 8 draws, 18 losses). They scored 41 goals and conceded 66, a goal difference of -25. At home they won 6, drew 5 and lost 8; away from home they won 6, drew 3 and lost 10. Their biggest win was 5-1 against West Brom (away), and their heaviest defeat was 0-7 against Liverpool (home). They kept 8 clean sheets and failed to score in 14 matches. Their expected goals (xG) were 34.1 for and 58.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Crystal Palace",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Southampton",
+  "text": "Southampton in the 2020-2021 Premier League season. Southampton finished in position 15 with 43 points from 38 matches (12 wins, 7 draws, 19 losses). They scored 47 goals and conceded 68, a goal difference of -21. At home they won 8, drew 3 and lost 8; away from home they won 4, drew 4 and lost 11. Their biggest win was 3-0 against Sheffield Utd (home), and their heaviest defeat was 0-9 against Manchester Utd (away). They kept 9 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 41.2 for and 53.1 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Southampton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Brighton",
+  "text": "Brighton in the 2020-2021 Premier League season. Brighton finished in position 16 with 41 points from 38 matches (9 wins, 14 draws, 15 losses). They scored 40 goals and conceded 46, a goal difference of -6. At home they won 4, drew 9 and lost 6; away from home they won 5, drew 5 and lost 9. Their biggest win was 3-0 against Newcastle Utd (home), and their heaviest defeat was 0-3 against Leicester City (away). They kept 12 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 51.0 for and 35.4 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Brighton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Burnley",
+  "text": "Burnley in the 2020-2021 Premier League season. Burnley finished in position 17 with 39 points from 38 matches (10 wins, 9 draws, 19 losses). They scored 33 goals and conceded 55, a goal difference of -22. At home they won 4, drew 6 and lost 9; away from home they won 6, drew 3 and lost 10. Their biggest win was 4-0 against Wolves (away), and their heaviest defeat was 0-5 against Manchester City (away). They kept 11 clean sheets and failed to score in 17 matches. Their expected goals (xG) were 39.5 for and 54.5 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Burnley",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Fulham",
+  "text": "Fulham in the 2020-2021 Premier League season. Fulham finished in position 18 with 28 points from 38 matches (5 wins, 13 draws, 20 losses). They scored 27 goals and conceded 53, a goal difference of -26. At home they won 2, drew 4 and lost 13; away from home they won 3, drew 9 and lost 7. Their biggest win was 2-0 against West Brom (home), and their heaviest defeat was 0-3 against Manchester City (home). They kept 9 clean sheets and failed to score in 18 matches. Their expected goals (xG) were 40.7 for and 52.7 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Fulham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-West Brom",
+  "text": "West Brom in the 2020-2021 Premier League season. West Brom finished in position 19 with 26 points from 38 matches (5 wins, 11 draws, 22 losses). They scored 35 goals and conceded 76, a goal difference of -41. At home they won 3, drew 6 and lost 10; away from home they won 2, drew 5 and lost 12. Their biggest win was 3-0 against Southampton (home), and their heaviest defeat was 0-5 against Manchester City (home). They kept 6 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 36.0 for and 68.0 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "West Brom",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2020-2021-Sheffield Utd",
+  "text": "Sheffield Utd in the 2020-2021 Premier League season. Sheffield Utd finished in position 20 with 23 points from 38 matches (7 wins, 2 draws, 29 losses). They scored 20 goals and conceded 63, a goal difference of -43. At home they won 5, drew 1 and lost 13; away from home they won 2, drew 1 and lost 16. Their biggest win was 1-0 against Burnley (home), and their heaviest defeat was 0-5 against Leicester City (away). They kept 5 clean sheets and failed to score in 21 matches. Their expected goals (xG) were 33.0 for and 62.4 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "Sheffield Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Manchester City",
+  "text": "Manchester City in the 2021-2022 Premier League season. Manchester City finished in position 1 with 93 points from 38 matches (29 wins, 6 draws, 3 losses). They scored 99 goals and conceded 26, a goal difference of +73. At home they won 15, drew 2 and lost 2; away from home they won 14, drew 4 and lost 1. Their biggest win was 7-0 against Leeds United (home), and their heaviest defeat was 0-2 against Crystal Palace (home). They kept 21 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 88.6 for and 24.8 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Manchester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Liverpool",
+  "text": "Liverpool in the 2021-2022 Premier League season. Liverpool finished in position 2 with 92 points from 38 matches (28 wins, 8 draws, 2 losses). They scored 94 goals and conceded 26, a goal difference of +68. At home they won 15, drew 4 and lost 0; away from home they won 13, drew 4 and lost 2. Their biggest win was 6-0 against Leeds United (home), and their heaviest defeat was 0-1 against Leicester City (away). They kept 21 clean sheets and failed to score in 1 matches. Their expected goals (xG) were 88.8 for and 33.7 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Liverpool",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Chelsea",
+  "text": "Chelsea in the 2021-2022 Premier League season. Chelsea finished in position 3 with 74 points from 38 matches (21 wins, 11 draws, 6 losses). They scored 76 goals and conceded 33, a goal difference of +43. At home they won 9, drew 7 and lost 3; away from home they won 12, drew 4 and lost 3. Their biggest win was 7-0 against Norwich City (home), and their heaviest defeat was 1-4 against Brentford (home). They kept 16 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 63.2 for and 32.9 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Chelsea",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Tottenham",
+  "text": "Tottenham in the 2021-2022 Premier League season. Tottenham finished in position 4 with 71 points from 38 matches (22 wins, 5 draws, 11 losses). They scored 69 goals and conceded 40, a goal difference of +29. At home they won 13, drew 1 and lost 5; away from home they won 9, drew 4 and lost 6. Their biggest win was 5-0 against Everton (home), and their heaviest defeat was 0-3 against Manchester Utd (home). They kept 16 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 61.2 for and 39.5 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Tottenham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Arsenal",
+  "text": "Arsenal in the 2021-2022 Premier League season. Arsenal finished in position 5 with 69 points from 38 matches (22 wins, 3 draws, 13 losses). They scored 61 goals and conceded 48, a goal difference of +13. At home they won 13, drew 2 and lost 4; away from home they won 9, drew 1 and lost 9. Their biggest win was 5-0 against Norwich City (away), and their heaviest defeat was 0-5 against Manchester City (away). They kept 13 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 60.4 for and 45.6 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Arsenal",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Manchester Utd",
+  "text": "Manchester Utd in the 2021-2022 Premier League season. Manchester Utd finished in position 6 with 58 points from 38 matches (16 wins, 10 draws, 12 losses). They scored 57 goals and conceded 57, a goal difference of +0. At home they won 10, drew 5 and lost 4; away from home they won 6, drew 5 and lost 8. Their biggest win was 5-1 against Leeds United (home), and their heaviest defeat was 0-5 against Liverpool (home). They kept 8 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 55.6 for and 53.0 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Manchester Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-West Ham",
+  "text": "West Ham in the 2021-2022 Premier League season. West Ham finished in position 7 with 56 points from 38 matches (16 wins, 8 draws, 14 losses). They scored 60 goals and conceded 51, a goal difference of +9. At home they won 9, drew 5 and lost 5; away from home they won 7, drew 3 and lost 9. Their biggest win was 4-0 against Norwich City (away), and their heaviest defeat was 1-3 against Brighton (away). They kept 8 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 51.4 for and 53.5 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "West Ham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Leicester City",
+  "text": "Leicester City in the 2021-2022 Premier League season. Leicester City finished in position 8 with 52 points from 38 matches (14 wins, 10 draws, 14 losses). They scored 62 goals and conceded 59, a goal difference of +3. At home they won 10, drew 4 and lost 5; away from home they won 4, drew 6 and lost 9. Their biggest win was 4-0 against Newcastle Utd (home), and their heaviest defeat was 0-3 against Chelsea (home). They kept 7 clean sheets and failed to score in 6 matches. Their expected goals (xG) were 48.2 for and 59.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Leicester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Brighton",
+  "text": "Brighton in the 2021-2022 Premier League season. Brighton finished in position 9 with 51 points from 38 matches (12 wins, 15 draws, 11 losses). They scored 42 goals and conceded 44, a goal difference of -2. At home they won 5, drew 7 and lost 7; away from home they won 7, drew 8 and lost 4. Their biggest win was 4-0 against Manchester Utd (home), and their heaviest defeat was 0-3 against Burnley (home). They kept 11 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 46.2 for and 42.9 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Brighton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Wolves",
+  "text": "Wolves in the 2021-2022 Premier League season. Wolves finished in position 10 with 51 points from 38 matches (15 wins, 6 draws, 17 losses). They scored 38 goals and conceded 43, a goal difference of -5. At home they won 7, drew 3 and lost 9; away from home they won 8, drew 3 and lost 8. Their biggest win was 4-0 against Watford (home), and their heaviest defeat was 1-5 against Manchester City (home). They kept 11 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 37.5 for and 56.7 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Wolves",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Newcastle Utd",
+  "text": "Newcastle Utd in the 2021-2022 Premier League season. Newcastle Utd finished in position 11 with 49 points from 38 matches (13 wins, 10 draws, 15 losses). They scored 44 goals and conceded 62, a goal difference of -18. At home they won 8, drew 6 and lost 5; away from home they won 5, drew 4 and lost 10. Their biggest win was 3-0 against Norwich City (away), and their heaviest defeat was 0-5 against Manchester City (away). They kept 8 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 38.2 for and 57.3 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Newcastle Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Crystal Palace",
+  "text": "Crystal Palace in the 2021-2022 Premier League season. Crystal Palace finished in position 12 with 48 points from 38 matches (11 wins, 15 draws, 12 losses). They scored 50 goals and conceded 46, a goal difference of +4. At home they won 7, drew 8 and lost 4; away from home they won 4, drew 7 and lost 8. Their biggest win was 3-0 against Arsenal (home), and their heaviest defeat was 0-3 against Tottenham (away). They kept 12 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 46.2 for and 41.0 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Crystal Palace",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Brentford",
+  "text": "Brentford in the 2021-2022 Premier League season. Brentford finished in position 13 with 46 points from 38 matches (13 wins, 7 draws, 18 losses). They scored 48 goals and conceded 56, a goal difference of -8. At home they won 7, drew 3 and lost 9; away from home they won 6, drew 4 and lost 9. Their biggest win was 3-0 against Southampton (home), and their heaviest defeat was 0-3 against Manchester Utd (away). They kept 9 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 45.8 for and 48.4 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Brentford",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Aston Villa",
+  "text": "Aston Villa in the 2021-2022 Premier League season. Aston Villa finished in position 14 with 45 points from 38 matches (13 wins, 6 draws, 19 losses). They scored 52 goals and conceded 54, a goal difference of -2. At home they won 6, drew 5 and lost 8; away from home they won 7, drew 1 and lost 11. Their biggest win was 4-0 against Southampton (home), and their heaviest defeat was 0-4 against Tottenham (home). They kept 11 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 43.9 for and 49.2 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Aston Villa",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Southampton",
+  "text": "Southampton in the 2021-2022 Premier League season. Southampton finished in position 15 with 40 points from 38 matches (9 wins, 13 draws, 16 losses). They scored 43 goals and conceded 67, a goal difference of -24. At home they won 6, drew 7 and lost 6; away from home they won 3, drew 6 and lost 10. Their biggest win was 4-1 against Brentford (home), and their heaviest defeat was 0-6 against Chelsea (home). They kept 8 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 44.7 for and 59.8 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Southampton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Everton",
+  "text": "Everton in the 2021-2022 Premier League season. Everton finished in position 16 with 39 points from 38 matches (11 wins, 6 draws, 21 losses). They scored 43 goals and conceded 66, a goal difference of -23. At home they won 9, drew 2 and lost 8; away from home they won 2, drew 4 and lost 13. Their biggest win was 3-0 against Leeds United (home), and their heaviest defeat was 0-5 against Tottenham (away). They kept 8 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 41.4 for and 55.2 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Everton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Leeds United",
+  "text": "Leeds United in the 2021-2022 Premier League season. Leeds United finished in position 17 with 38 points from 38 matches (9 wins, 11 draws, 18 losses). They scored 42 goals and conceded 79, a goal difference of -37. At home they won 4, drew 6 and lost 9; away from home they won 5, drew 5 and lost 9. Their biggest win was 3-0 against Watford (away), and their heaviest defeat was 0-7 against Manchester City (away). They kept 5 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 43.9 for and 67.7 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Leeds United",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Burnley",
+  "text": "Burnley in the 2021-2022 Premier League season. Burnley finished in position 18 with 35 points from 38 matches (7 wins, 14 draws, 17 losses). They scored 34 goals and conceded 53, a goal difference of -19. At home they won 5, drew 6 and lost 8; away from home they won 2, drew 8 and lost 9. Their biggest win was 3-0 against Brighton (away), and their heaviest defeat was 0-4 against Chelsea (home). They kept 9 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 39.8 for and 57.1 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Burnley",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Watford",
+  "text": "Watford in the 2021-2022 Premier League season. Watford finished in position 19 with 23 points from 38 matches (6 wins, 5 draws, 27 losses). They scored 34 goals and conceded 77, a goal difference of -43. At home they won 2, drew 2 and lost 15; away from home they won 4, drew 3 and lost 12. Their biggest win was 4-1 against Manchester Utd (home), and their heaviest defeat was 0-5 against Liverpool (home). They kept 4 clean sheets and failed to score in 18 matches. Their expected goals (xG) were 39.9 for and 64.2 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Watford",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2021-2022-Norwich City",
+  "text": "Norwich City in the 2021-2022 Premier League season. Norwich City finished in position 20 with 22 points from 38 matches (5 wins, 7 draws, 26 losses). They scored 23 goals and conceded 84, a goal difference of -61. At home they won 3, drew 3 and lost 13; away from home they won 2, drew 4 and lost 13. Their biggest win was 3-0 against Watford (away), and their heaviest defeat was 0-7 against Chelsea (away). They kept 6 clean sheets and failed to score in 22 matches. Their expected goals (xG) were 32.4 for and 75.5 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "Norwich City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Manchester City",
+  "text": "Manchester City in the 2022-2023 Premier League season. Manchester City finished in position 1 with 89 points from 38 matches (28 wins, 5 draws, 5 losses). They scored 94 goals and conceded 33, a goal difference of +61. At home they won 17, drew 1 and lost 1; away from home they won 11, drew 4 and lost 4. Their biggest win was 6-0 against Nott'ham Forest (home), and their heaviest defeat was 1-2 against Brentford (home). They kept 13 clean sheets and failed to score in 3 matches. Their expected goals (xG) were 78.7 for and 32.2 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Manchester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Arsenal",
+  "text": "Arsenal in the 2022-2023 Premier League season. Arsenal finished in position 2 with 84 points from 38 matches (26 wins, 6 draws, 6 losses). They scored 88 goals and conceded 43, a goal difference of +45. At home they won 14, drew 3 and lost 2; away from home they won 12, drew 3 and lost 4. Their biggest win was 5-0 against Wolves (home), and their heaviest defeat was 0-3 against Brighton (home). They kept 14 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 71.7 for and 42.2 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Arsenal",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Manchester Utd",
+  "text": "Manchester Utd in the 2022-2023 Premier League season. Manchester Utd finished in position 3 with 75 points from 38 matches (23 wins, 6 draws, 9 losses). They scored 58 goals and conceded 43, a goal difference of +15. At home they won 15, drew 3 and lost 1; away from home they won 8, drew 3 and lost 8. Their biggest win was 4-1 against Chelsea (home), and their heaviest defeat was 0-7 against Liverpool (away). They kept 17 clean sheets and failed to score in 7 matches. Their expected goals (xG) were 67.5 for and 50.3 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Manchester Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Newcastle Utd",
+  "text": "Newcastle Utd in the 2022-2023 Premier League season. Newcastle Utd finished in position 4 with 71 points from 38 matches (19 wins, 14 draws, 5 losses). They scored 68 goals and conceded 33, a goal difference of +35. At home they won 11, drew 6 and lost 2; away from home they won 8, drew 8 and lost 3. Their biggest win was 6-1 against Tottenham (home), and their heaviest defeat was 0-3 against Aston Villa (away). They kept 14 clean sheets and failed to score in 11 matches. Their expected goals (xG) were 72.1 for and 39.9 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Newcastle Utd",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Liverpool",
+  "text": "Liverpool in the 2022-2023 Premier League season. Liverpool finished in position 5 with 67 points from 38 matches (19 wins, 10 draws, 9 losses). They scored 75 goals and conceded 47, a goal difference of +28. At home they won 13, drew 5 and lost 1; away from home they won 6, drew 5 and lost 8. Their biggest win was 9-0 against Bournemouth (home), and their heaviest defeat was 1-4 against Manchester City (away). They kept 14 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 72.5 for and 50.9 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Liverpool",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Brighton",
+  "text": "Brighton in the 2022-2023 Premier League season. Brighton finished in position 6 with 62 points from 38 matches (18 wins, 8 draws, 12 losses). They scored 72 goals and conceded 53, a goal difference of +19. At home they won 10, drew 4 and lost 5; away from home they won 8, drew 4 and lost 7. Their biggest win was 6-0 against Wolves (home), and their heaviest defeat was 1-5 against Everton (home). They kept 12 clean sheets and failed to score in 5 matches. Their expected goals (xG) were 73.3 for and 49.9 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Brighton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Aston Villa",
+  "text": "Aston Villa in the 2022-2023 Premier League season. Aston Villa finished in position 7 with 61 points from 38 matches (18 wins, 7 draws, 13 losses). They scored 51 goals and conceded 46, a goal difference of +5. At home they won 12, drew 2 and lost 5; away from home they won 6, drew 5 and lost 8. Their biggest win was 4-0 against Brentford (home), and their heaviest defeat was 0-4 against Newcastle Utd (away). They kept 12 clean sheets and failed to score in 8 matches. Their expected goals (xG) were 50.2 for and 52.5 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Aston Villa",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Tottenham",
+  "text": "Tottenham in the 2022-2023 Premier League season. Tottenham finished in position 8 with 60 points from 38 matches (18 wins, 6 draws, 14 losses). They scored 70 goals and conceded 63, a goal difference of +7. At home they won 12, drew 1 and lost 6; away from home they won 6, drew 5 and lost 8. Their biggest win was 6-2 against Leicester City (home), and their heaviest defeat was 1-6 against Newcastle Utd (away). They kept 10 clean sheets and failed to score in 4 matches. Their expected goals (xG) were 57.3 for and 49.5 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Tottenham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Brentford",
+  "text": "Brentford in the 2022-2023 Premier League season. Brentford finished in position 9 with 59 points from 38 matches (15 wins, 14 draws, 9 losses). They scored 58 goals and conceded 46, a goal difference of +12. At home they won 10, drew 7 and lost 2; away from home they won 5, drew 7 and lost 7. Their biggest win was 4-0 against Manchester Utd (home), and their heaviest defeat was 0-4 against Aston Villa (away). They kept 12 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 57.0 for and 50.3 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Brentford",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Fulham",
+  "text": "Fulham in the 2022-2023 Premier League season. Fulham finished in position 10 with 52 points from 38 matches (15 wins, 7 draws, 16 losses). They scored 55 goals and conceded 53, a goal difference of +2. At home they won 8, drew 5 and lost 6; away from home they won 7, drew 2 and lost 10. Their biggest win was 3-0 against Aston Villa (home), and their heaviest defeat was 0-3 against Arsenal (home). They kept 9 clean sheets and failed to score in 9 matches. Their expected goals (xG) were 46.3 for and 63.7 against, so they scored more goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Fulham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Crystal Palace",
+  "text": "Crystal Palace in the 2022-2023 Premier League season. Crystal Palace finished in position 11 with 45 points from 38 matches (11 wins, 12 draws, 15 losses). They scored 40 goals and conceded 49, a goal difference of -9. At home they won 7, drew 7 and lost 5; away from home they won 4, drew 5 and lost 10. Their biggest win was 5-1 against Leeds United (away), and their heaviest defeat was 0-4 against Tottenham (home). They kept 9 clean sheets and failed to score in 16 matches. Their expected goals (xG) were 39.3 for and 48.2 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Crystal Palace",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Chelsea",
+  "text": "Chelsea in the 2022-2023 Premier League season. Chelsea finished in position 12 with 44 points from 38 matches (11 wins, 11 draws, 16 losses). They scored 38 goals and conceded 47, a goal difference of -9. At home they won 6, drew 7 and lost 6; away from home they won 5, drew 4 and lost 10. Their biggest win was 3-0 against Wolves (home), and their heaviest defeat was 1-4 against Manchester Utd (away). They kept 10 clean sheets and failed to score in 14 matches. Their expected goals (xG) were 49.6 for and 52.5 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Chelsea",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Wolves",
+  "text": "Wolves in the 2022-2023 Premier League season. Wolves finished in position 13 with 41 points from 38 matches (11 wins, 8 draws, 19 losses). They scored 31 goals and conceded 58, a goal difference of -27. At home they won 9, drew 3 and lost 7; away from home they won 2, drew 5 and lost 12. Their biggest win was 3-0 against Liverpool (home), and their heaviest defeat was 0-6 against Brighton (away). They kept 11 clean sheets and failed to score in 15 matches. Their expected goals (xG) were 37.1 for and 60.4 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Wolves",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-West Ham",
+  "text": "West Ham in the 2022-2023 Premier League season. West Ham finished in position 14 with 40 points from 38 matches (11 wins, 7 draws, 20 losses). They scored 42 goals and conceded 55, a goal difference of -13. At home they won 8, drew 4 and lost 7; away from home they won 3, drew 3 and lost 13. Their biggest win was 4-0 against Nott'ham Forest (home), and their heaviest defeat was 1-5 against Newcastle Utd (home). They kept 9 clean sheets and failed to score in 13 matches. Their expected goals (xG) were 49.2 for and 53.0 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "West Ham",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Bournemouth",
+  "text": "Bournemouth in the 2022-2023 Premier League season. Bournemouth finished in position 15 with 39 points from 38 matches (11 wins, 6 draws, 21 losses). They scored 37 goals and conceded 71, a goal difference of -34. At home they won 6, drew 4 and lost 9; away from home they won 5, drew 2 and lost 12. Their biggest win was 4-1 against Leeds United (home), and their heaviest defeat was 0-9 against Liverpool (away). They kept 8 clean sheets and failed to score in 18 matches. Their expected goals (xG) were 38.3 for and 63.7 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Bournemouth",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Nott'ham Forest",
+  "text": "Nott'ham Forest in the 2022-2023 Premier League season. Nott'ham Forest finished in position 16 with 38 points from 38 matches (9 wins, 11 draws, 18 losses). They scored 38 goals and conceded 68, a goal difference of -30. At home they won 8, drew 6 and lost 5; away from home they won 1, drew 5 and lost 13. Their biggest win was 3-1 against Brighton (home), and their heaviest defeat was 0-6 against Manchester City (away). They kept 8 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 39.5 for and 64.2 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Nott'ham Forest",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Everton",
+  "text": "Everton in the 2022-2023 Premier League season. Everton finished in position 17 with 36 points from 38 matches (8 wins, 12 draws, 18 losses). They scored 34 goals and conceded 57, a goal difference of -23. At home they won 6, drew 3 and lost 10; away from home they won 2, drew 9 and lost 8. Their biggest win was 5-1 against Brighton (away), and their heaviest defeat was 0-4 against Arsenal (away). They kept 9 clean sheets and failed to score in 14 matches. Their expected goals (xG) were 45.3 for and 65.7 against, so they scored fewer goals than their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Everton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Leicester City",
+  "text": "Leicester City in the 2022-2023 Premier League season. Leicester City finished in position 18 with 34 points from 38 matches (9 wins, 7 draws, 22 losses). They scored 51 goals and conceded 68, a goal difference of -17. At home they won 5, drew 4 and lost 10; away from home they won 4, drew 3 and lost 12. Their biggest win was 4-0 against Nott'ham Forest (home), and their heaviest defeat was 2-6 against Tottenham (away). They kept 7 clean sheets and failed to score in 12 matches. Their expected goals (xG) were 50.5 for and 63.4 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Leicester City",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Leeds United",
+  "text": "Leeds United in the 2022-2023 Premier League season. Leeds United finished in position 19 with 31 points from 38 matches (7 wins, 10 draws, 21 losses). They scored 48 goals and conceded 78, a goal difference of -30. At home they won 5, drew 7 and lost 7; away from home they won 2, drew 3 and lost 14. Their biggest win was 3-0 against Chelsea (home), and their heaviest defeat was 1-6 against Liverpool (home). They kept 5 clean sheets and failed to score in 10 matches. Their expected goals (xG) were 47.5 for and 67.1 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Leeds United",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2022-2023-Southampton",
+  "text": "Southampton in the 2022-2023 Premier League season. Southampton finished in position 20 with 25 points from 38 matches (6 wins, 7 draws, 25 losses). They scored 36 goals and conceded 73, a goal difference of -37. At home they won 2, drew 5 and lost 12; away from home they won 4, drew 2 and lost 13. Their biggest win was 1-0 against Leicester City (home), and their heaviest defeat was 0-4 against Manchester City (away). They kept 4 clean sheets and failed to score in 15 matches. Their expected goals (xG) were 37.9 for and 61.2 against, so they scored roughly as many goals as their chances suggested.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "Southampton",
+   "type": "team_season"
+  }
+ },
+ {
+  "id": "2018-2019-overview",
+  "text": "Overview of the 2018-2019 Premier League season. Manchester City won the title with 98 points. There were 380 matches and 1072 goals, an average of 2.82 goals per match. Manchester City scored the most goals with 95. One of the highest scoring matches was Crystal Palace 5-3 Bournemouth.",
+  "metadata": {
+   "season": "2018-2019",
+   "team": "all",
+   "type": "season_overview"
+  }
+ },
+ {
+  "id": "2019-2020-overview",
+  "text": "Overview of the 2019-2020 Premier League season. Liverpool won the title with 99 points. There were 380 matches and 1034 goals, an average of 2.72 goals per match. Manchester City scored the most goals with 102. One of the highest scoring matches was Southampton 0-9 Leicester City.",
+  "metadata": {
+   "season": "2019-2020",
+   "team": "all",
+   "type": "season_overview"
+  }
+ },
+ {
+  "id": "2020-2021-overview",
+  "text": "Overview of the 2020-2021 Premier League season. Manchester City won the title with 86 points. There were 380 matches and 1024 goals, an average of 2.69 goals per match. Manchester City scored the most goals with 83. One of the highest scoring matches was Aston Villa 7-2 Liverpool.",
+  "metadata": {
+   "season": "2020-2021",
+   "team": "all",
+   "type": "season_overview"
+  }
+ },
+ {
+  "id": "2021-2022-overview",
+  "text": "Overview of the 2021-2022 Premier League season. Manchester City won the title with 93 points. There were 380 matches and 1071 goals, an average of 2.82 goals per match. Manchester City scored the most goals with 99. One of the highest scoring matches was Manchester City 6-3 Leicester City.",
+  "metadata": {
+   "season": "2021-2022",
+   "team": "all",
+   "type": "season_overview"
+  }
+ },
+ {
+  "id": "2022-2023-overview",
+  "text": "Overview of the 2022-2023 Premier League season. Manchester City won the title with 89 points. There were 380 matches and 1084 goals, an average of 2.85 goals per match. Manchester City scored the most goals with 94. One of the highest scoring matches was Liverpool 9-0 Bournemouth.",
+  "metadata": {
+   "season": "2022-2023",
+   "team": "all",
+   "type": "season_overview"
+  }
+ }
+]
