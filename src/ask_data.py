@@ -10,7 +10,8 @@ client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 MODEL = "gemini-3.1-flash-lite"
 
 # Protection 1: open the database in READ-ONLY mode
-con = sqlite3.connect("file:data/epl.db?mode=ro", uri=True)
+# con = sqlite3.connect("file:data/epl.db?mode=ro", uri=True)
+con = sqlite3.connect("file:data/epl.db?mode=ro", uri=True, check_same_thread=False)
 
 COLUMN_NOTES = """
 Table matches has one row per Premier League match, seasons 2018-2019 to 2022-2023.
@@ -27,8 +28,8 @@ Rules:
 - Total goals in a match = Home_Goals + Away_Goals
 - To count a team's results, look at both Home_Team and Away_Team
 - Ignore NULL attendance when averaging
-- For "highest", "most" or "lowest" questions, never use LIMIT 1. Return every row tied
-  for the top value (for example, compare with a subquery that finds the maximum).
+- For "highest", "most" or "lowest" questions, never use LIMIT 1. Return every row tied for the top value (for example, compare with a subquery that finds the maximum).
+- "Season" is the football season (for example '2021-2022'). If the user mentions only a calendar year like 2022, filter by the year in Date (matches played in that calendar year) and say so, never by Season alone.
 """
 
 # Protection 2: words that should never appear in a read-only query

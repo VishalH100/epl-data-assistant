@@ -1,0 +1,11 @@
+question,status,retrieved,answer
+How many points did Manchester City finish with in 2018-2019?,PASS,Manchester City 2018-2019; Manchester City 2018-2019; Manchester City 2018-2019,Manchester City finished with 98 points in the 2018-2019 Premier League season [1].
+What was Liverpool's goal difference in 2019-2020?,PASS,Liverpool 2019-2020; Liverpool 2019-2020; Liverpool 2019-2020,Liverpool's goal difference in the 2019-2020 season was +52 [1].
+What was Arsenal's biggest win in 2022-2023?,PASS,Arsenal 2022-2023; Arsenal 2022-2023; Arsenal 2022-2023,Arsenal's biggest win in the 2022-2023 season was 5-0 against Wolves [2].
+How many clean sheets did Manchester City keep in 2018-2019?,PASS,Manchester City 2018-2019; Manchester City 2018-2019; Manchester City 2018-2019,"Manchester City kept 20 clean sheets in the 2018-2019 season [2], [3]."
+Which team won the title in 2020-2021?,PASS,all 2020-2021; Leicester City 2020-2021; Burnley 2020-2021; Wolves 2020-2021,Manchester City won the title in the 2020-2021 season [1].
+How many goals were scored in the 2021-2022 season?,PASS,all 2021-2022; Chelsea 2021-2022; Southampton 2021-2022; Liverpool 2021-2022,There were 1071 goals scored in the 2021-2022 Premier League season [1].
+What was Leicester City's heaviest defeat in 2019-2020?,ANSWER WRONG,Leicester City 2019-2020; Leicester City 2019-2020; Leicester City 2019-2020,
+Did Newcastle United score more or fewer goals than their xG suggested in 2022-2023?,PASS,Newcastle Utd 2022-2023; Newcastle Utd 2022-2023; Newcastle Utd 2022-2023,"Newcastle United scored fewer goals than their expected goals (xG) suggested, as their xG was 72.1 and they scored 68 goals [1], [2]."
+How many away wins did Tottenham have in 2018-2019?,PASS,Tottenham 2018-2019; Tottenham 2018-2019; Tottenham 2018-2019,"Tottenham had 11 away wins in the 2018-2019 season [1], [2]."
+What position did Chelsea finish in 2021-2022?,PASS,Chelsea 2021-2022; Chelsea 2021-2022; Chelsea 2021-2022,Chelsea finished in position 3 in the 2021-2022 Premier League season [1].

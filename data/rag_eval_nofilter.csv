@@ -1,0 +1,11 @@
+question,status,retrieved,answer
+How many points did Manchester City finish with in 2018-2019?,PASS,Manchester City 2018-2019; Manchester City 2019-2020; Manchester City 2020-2021; Manchester City 2021-2022,Manchester City finished the 2018-2019 season with 98 points [1].
+What was Liverpool's goal difference in 2019-2020?,PASS,Liverpool 2019-2020; Liverpool 2020-2021; Liverpool 2021-2022; Liverpool 2018-2019,Liverpool's goal difference in the 2019-2020 season was +52 [1].
+What was Arsenal's biggest win in 2022-2023?,ANSWER WRONG,Arsenal 2022-2023; Arsenal 2021-2022; Arsenal 2020-2021; Arsenal 2019-2020,I could not find that in the reports.
+How many clean sheets did Manchester City keep in 2018-2019?,ANSWER WRONG,Manchester City 2018-2019; Manchester City 2019-2020; Manchester City 2021-2022; Manchester City 2022-2023,I could not find that in the reports.
+Which team won the title in 2020-2021?,PASS,all 2020-2021; Leicester City 2020-2021; Burnley 2020-2021; Wolves 2020-2021,Manchester City won the title in the 2020-2021 season [1].
+How many goals were scored in the 2021-2022 season?,PASS,all 2021-2022; all 2022-2023; all 2020-2021; Chelsea 2021-2022,There were 1071 goals scored in the 2021-2022 Premier League season [1].
+What was Leicester City's heaviest defeat in 2019-2020?,ANSWER WRONG,Leicester City 2019-2020; Leicester City 2018-2019; Leicester City 2020-2021; Leicester City 2021-2022,I could not find that in the reports.
+Did Newcastle United score more or fewer goals than their xG suggested in 2022-2023?,RETRIEVAL MISS,Fulham 2022-2023; Watford 2021-2022; Tottenham 2022-2023; Tottenham 2020-2021,I could not find that in the reports.
+How many away wins did Tottenham have in 2018-2019?,PASS,Tottenham 2018-2019; Tottenham 2019-2020; Tottenham 2021-2022; Tottenham 2020-2021,Tottenham had 11 away wins in the 2018-2019 season [1].
+What position did Chelsea finish in 2021-2022?,PASS,Chelsea 2021-2022; Chelsea 2022-2023; Chelsea 2020-2021; Chelsea 2019-2020,Chelsea finished in position 3 in the 2021-2022 Premier League season [1].
