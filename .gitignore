@@ -226,3 +226,4 @@ __marimo__/
 .venv/
 
 data/chroma/
+data/epl.db

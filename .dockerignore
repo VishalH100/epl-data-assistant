@@ -1,0 +1,10 @@
+.venv
+.env
+.git
+__pycache__
+*.pyc
+data/chroma
+data/epl.db
+data/reports.json
+images
+powerbi

@@ -24,6 +24,9 @@ Columns:
 - Home_xG, Away_xG: expected goals
 - Attendance (can be NULL, mainly 2019-2021), Venue, Referee
 - B365H, B365D, B365A: Bet365 odds for home win, draw, away win
+- To calculate a team's total goal difference in ONE row (do NOT use UNION ALL without summing), use:
+  SELECT SUM(CASE WHEN Home_Team = 'Team' THEN Home_Goals - Away_Goals WHEN Away_Team = 'Team' THEN Away_Goals - Home_Goals ELSE 0 END) AS Goal_Difference FROM matches WHERE Season = 'YYYY-YYYY';
+
 Rules:
 - Total goals in a match = Home_Goals + Away_Goals
 - To count a team's results, look at both Home_Team and Away_Team
