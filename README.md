@@ -2,10 +2,11 @@
 
 An AI agent that answers questions about Premier League matches (2018-2019 to 2022-2023). It chooses between two tools: a **text-to-SQL** tool for exact numbers, and a **RAG** tool that searches season reports. Every answer shows the steps the agent took.
 
-**Live demo:** TODO paste your Streamlit link here
-**Demo video:** TODO paste your video link here (or delete this line)
+**Live demo:** https://epl-data-assistant.streamlit.app
 
-![App screenshot](images/app.png)
+![App screenshot](images/app1.png)
+![App screenshot](images/app2.png)
+
 
 ## What it does
 
@@ -35,15 +36,15 @@ I tested each part with fixed questions that have known correct answers.
 
 | Test set | Result |
 |---|---|
-| Text-to-SQL, 10 questions, first run | TODO/10 |
-| Text-to-SQL, after fixes | TODO/10 |
-| RAG, correct report found, without filters | TODO/10 |
-| RAG, correct report found, with filters | TODO/10 |
-| RAG, fully correct answers, with filters | TODO/10 |
-| Agent, 12 questions, first run | TODO/12 |
-| Agent, after fixes | TODO/12 |
+| Text-to-SQL, 10 questions, first run | 8/10 |
+| Text-to-SQL, after fixes | 10/10 |
+| RAG, correct report found, without filters | 10/10 |
+| RAG, correct report found, with filters | 10/10 |
+| RAG, fully correct answers, with filters | 6/10 |
+| Agent, 12 questions, first run | 12/12 |
+| Agent, after fixes | 12/12 |
 
-**What I learned from testing:** TODO (for example: the model misread abbreviated columns until I added a data dictionary; "highest scoring match" returned one of six tied matches until I added a tie rule; plain similarity search mixed up seasons until I added filters).
+**What I learned from testing:** The model misread abbreviated columns until I added a data dictionary. "Highest scoring match" returned one of six tied matches until I added a tie rule. Plain similarity search mixed up seasons until I added filters.
 
 ## Data
 
@@ -51,8 +52,8 @@ Five seasons, 1,900 matches (380 per season). The original score column containe
 
 ## Machine learning experiments
 
-- Regression of goals on expected goals (R2 TODO).
-- Home win prediction from pre-match odds, with cross-validation and a time-based test (ROC-AUC TODO), compared with a baseline. Draws are very hard to predict.
+- Regression of goals on expected goals (R2 = 0.362, MAE = 0.812 goals; each +1.0 xG adds ~0.98 actual goals).
+- Home win prediction from pre-match odds, with 5-fold cross-validation (ROC-AUC = 0.733) and a time-based test on 2022–2023 (ROC-AUC = 0.722 vs. 0.500 baseline). Draws are very hard to predict (recall = 0.02–0.05 in multi-class H/D/A classification).
 
 ## Tech stack
 

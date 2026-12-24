@@ -1,13 +1,13 @@
 question,status,tools,answer
 How many matches are in the database?,PASS,run_sql_query,"There are 1,900 matches in the database, according to the `run_sql_query` tool."
-How many matches ended in a draw?,PASS,run_sql_query,A total of 421 matches ended in a draw between the 2018-2019 and 2022-2023 seasons. This fact comes from the run_sql_query tool.
+How many matches ended in a draw?,PASS,run_sql_query,A total of 421 matches ended in a draw between the 2018-2019 and 2022-2023 seasons. This fact was retrieved using the run_sql_query tool.
 How many home wins did Liverpool have in 2019-2020?,PASS,run_sql_query,Liverpool had 18 home wins in the 2019-2020 season. This fact was retrieved using the run_sql_query tool.
 Which team scored the most goals in total in 2022-2023?,PASS,run_sql_query,Manchester City scored the most goals in the 2022-2023 season with a total of 94 goals. This fact was retrieved using the run_sql_query tool.
-Which referee officiated the most matches?,PASS,run_sql_query,"The referee who officiated the most matches is Anthony Taylor, with a total of 150 matches. This information was obtained using the run_sql_query tool."
-How many goals were scored in total across all seasons?,PASS,run_sql_query,"A total of 5,285 goals were scored across all seasons from 2018-2019 to 2022-2023. This fact was retrieved using the run_sql_query tool."
-How many points did Manchester City finish with in 2018-2019?,PASS,search_season_reports,Manchester City finished the 2018-2019 Premier League season with 98 points [1]. This information was obtained from the season reports.
+Which referee officiated the most matches?,PASS,run_sql_query,"The referee who officiated the most matches is Anthony Taylor, with 150 matches. This information was obtained using the run_sql_query tool."
+How many goals were scored in total across all seasons?,PASS,run_sql_query,"A total of 5,285 goals were scored across all seasons from 2018-2019 to 2022-2023, according to the `run_sql_query` tool."
+How many points did Manchester City finish with in 2018-2019?,PASS,run_sql_query,Manchester City finished the 2018-2019 season with 98 points. This fact was retrieved using the run_sql_query tool.
 What was Liverpool's goal difference in 2019-2020?,PASS,run_sql_query,Liverpool's goal difference in the 2019-2020 season was 52. This fact was retrieved using the run_sql_query tool.
 What was Arsenal's biggest win in 2022-2023?,PASS,search_season_reports,Arsenal's biggest win in the 2022-2023 season was a 5-0 victory against Wolves at home [2]. This information comes from the season report for Arsenal [2].
-Which team won the title in 2020-2021?,PASS,"search_season_reports, run_sql_query",Manchester City won the Premier League title in the 2020-2021 season with 86 points. This fact was confirmed using the `run_sql_query` tool.
-What was Leicester City's heaviest defeat in 2019-2020?,PASS,search_season_reports,Leicester City's heaviest defeat in the 2019-2020 season was a 0-4 loss against Liverpool at home [2]. This information comes from the season report [2].
-What position did Chelsea finish in 2021-2022?,PASS,search_season_reports,Chelsea finished in 3rd position in the 2021-2022 Premier League season [1]. This information comes from the search_season_reports tool.
+Which team won the title in 2020-2021?,PASS,"search_season_reports, run_sql_query, run_sql_query",Manchester City won the Premier League title in the 2020-2021 season with 86 points. This fact was retrieved using the run_sql_query tool.
+What was Leicester City's heaviest defeat in 2019-2020?,PASS,search_season_reports,Leicester City's heaviest defeat in the 2019-2020 season was a 0-4 loss at home against Liverpool [2].
+What position did Chelsea finish in 2021-2022?,PASS,search_season_reports,Chelsea finished in 3rd position in the 2021-2022 Premier League season [1]. This information was obtained from the search_season_reports tool.

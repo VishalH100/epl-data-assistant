@@ -26,7 +26,9 @@ Columns:
 - B365H, B365D, B365A: Bet365 odds for home win, draw, away win
 - To calculate a team's total goal difference in ONE row (do NOT use UNION ALL without summing), use:
   SELECT SUM(CASE WHEN Home_Team = 'Team' THEN Home_Goals - Away_Goals WHEN Away_Team = 'Team' THEN Away_Goals - Home_Goals ELSE 0 END) AS Goal_Difference FROM matches WHERE Season = 'YYYY-YYYY';
+- When answering "which team" or "which referee" (superlative/ranking questions), ALWAYS include BOTH the name AND the calculated metric (e.g., total goals, match count) in the SELECT columns, ordered descending (e.g., ORDER BY metric DESC LIMIT 1).
 
+  
 Rules:
 - Total goals in a match = Home_Goals + Away_Goals
 - To count a team's results, look at both Home_Team and Away_Team
