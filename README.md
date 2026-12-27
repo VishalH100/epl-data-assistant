@@ -38,11 +38,13 @@ I tested each part with fixed questions that have known correct answers.
 |---|---|
 | Text-to-SQL, 10 questions, first run | 8/10 |
 | Text-to-SQL, after fixes | 10/10 |
-| RAG, correct report found, without filters | 10/10 |
+| RAG, correct report found, without filters | 9/10 |
 | RAG, correct report found, with filters | 10/10 |
-| RAG, fully correct answers, with filters | 6/10 |
-| Agent, 12 questions, first run | 12/12 |
+| RAG, fully correct answers, without filters | 6/10 |
+| RAG, fully correct answers, with filters | 10/10 |
+| Agent, 12 questions, first run | 11/12 |
 | Agent, after fixes | 12/12 |
+
 
 **What I learned from testing:** The model misread abbreviated columns until I added a data dictionary. "Highest scoring match" returned one of six tied matches until I added a tie rule. Plain similarity search mixed up seasons until I added filters.
 
